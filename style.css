@@ -1,0 +1,105 @@
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+}
+header{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    width: 1152px;
+    justify-content:space-between;
+    background-color: azure;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    align-items:center;
+    gap: 20px;
+}
+header button{
+   width: 220px;
+   height: 40px;
+   border: 1px solid  #925754;
+   color: #925754;
+   border-radius: 5px;
+   font-size: 10px;
+   font-weight: 700;
+}
+header button:hover {
+    background-color: #925754;
+    color: white;
+}
+.banner{
+    width: 1140px;
+    height: 652px;
+    position: relative;
+}
+.banner  img{
+    width: 1150px;
+    height: 652px;
+}
+.text{
+    position: absolute;
+    top: 60px;
+    left: 60px;
+}
+.text h2{
+    font-size: 55px;
+    font-weight: 400;
+}
+.text p{
+    font-size: 21px;
+    font-weight: 400;
+}
+#gold{
+    width: 172px;
+    height: 50px;
+    background-color:#bb9519;
+    color:white;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+#gold2{
+    width: 429px;
+    height: 50px;
+    border-color: red;
+    color: red;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: transparent;
+}
+#vogue{
+    width: 1079px;
+    margin-left: 150px;
+}
+.vogue{
+    margin-left: 150px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    
+}
+.vogue img{
+    width: 525px;
+    height: 601px;
+}
+.vogue-text h4{
+   font-size: 40px;
+   font-weight: 400;
+}
+.vogue-text h5{
+   font-size: 21px;
+   font-weight: 400;
+}
+.vogue-text p{
+    font-size: 21px;
+    font-weight: 400;
+}
+.vogue-text button{
+    width: 196px;
+    height: 50%;
+    border: 1px solid #7c661d;
+    font-size: 18px;
+    font-weight: 400;
+}

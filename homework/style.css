@@ -1,0 +1,79 @@
+.wrapper {
+    width: 1480px;
+    height: 60px;
+    margin: 0 auto;
+    color: black;
+    background-color: blueviolet;
+}
+header{
+display: flex;
+justify-content: space-between;
+}
+header img{
+     position: relative;
+     top: 100px;
+     right: 500px;
+}
+main img{
+   width: 760px;
+   height: 797px;
+   position: relative;
+   left: 720px;
+}
+main h1{
+    position: relative;
+    bottom: 600px;
+    color: blueviolet;
+}
+main p{
+    position: relative;
+    bottom: 600px;
+}
+main {
+    background-color: white;
+}
+.client{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 400px;
+}
+.help{
+    width: 1480px;
+    height: 800px;
+    background-color: dimgrey;
+
+}
+.box1{
+    width: 346px;
+    height: 450px;
+    color: white;
+    background-color: blueviolet;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    display: flex;
+}
+.box3{
+    width: 346px;
+    height: 450px;
+    color: white;
+    background-color: blueviolet;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+.box3{
+    width: 346px;
+    height: 450px;
+    color: white;
+    background-color: blueviolet;
+    position: relative;
+    bottom: 800px;
+    left: 500px;
+}
+.how{
+    width: 1480px;
+    height: 700px;
+    color: gray;
+}
